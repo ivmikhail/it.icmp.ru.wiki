@@ -1,0 +1,1 @@
+Для изучения ASP.NET MVC, it.icmp.ru было решено переписать на "ASP.NET MVC Framework":http://ru.wikipedia.org/wiki/ASP.NET_MVC_Framework, т.к. это более вебовская архитектура.
