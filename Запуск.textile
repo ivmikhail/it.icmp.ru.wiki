@@ -19,7 +19,8 @@ h2. База данных
 
 * Восстанавливаем базу из бэкапа (mvc/db/itc.rar - архив бэкапа)
 * Для доступа в админку, нужно зарегистрировать нового пользователя и задать роль админа (поле Role таблице User)
-* Прописать ConnectionString в файле web.config в виде <pre><add name="Имя_своего_компьютера" connectionString="данные строки подключения" providerName="System.Data.SqlClient" /></pre>
+* Прописать ConnectionString в файле web.config в виде 
+<pre><code><add name="Имя_своего_компьютера" connectionString="данные строки подключения" providerName="System.Data.SqlClient" /></code></pre>
 
 h2. Настройки
 
