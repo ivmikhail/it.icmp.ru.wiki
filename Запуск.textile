@@ -1,0 +1,42 @@
+h2. Установка ПО
+
+h3. Девелоперский комп
+
+* Visuial Web Developer 2010 (или круче, типа Visuial Studio 2010 Professional)
+** .NET Framework 4.0
+** ASP.NET MVC 2.0
+* SQL Server 2008 R2 Express (или круче)
+* SVN Client (см "репа":http://it.icmp.ru:3000/wiki/itc#Репозиторий)
+
+h3. Сервер
+
+* IIS 6 (или выше)
+* .NET Framework 4.0
+* ASP.NET MVC 2.0
+* SQL Server 2008 Express (или круче)
+
+h2. База данных
+
+* Восстанавливаем базу из бэкапа (mvc/db/itc.rar - архив бэкапа)
+* Для доступа в админку, нужно зарегистрировать нового пользователя и задать роль админа (поле Role таблице User)
+* Прописать ConnectionString в файле web.config в виде <pre><add name="Имя_своего_компьютера" connectionString="данные строки подключения" providerName="System.Data.SqlClient" /></pre>
+
+h2. Настройки
+
+* Все настройки находятся в App.Config, назначения параметров прописаны как комментарии в самом файле
+* Если надо что-то там поменять связанное с вашим компьютером (путь куда-то например), то можно прописать так <pre>
+    <add key="IndexerPath" value="C:\Temp\"/>
+    <add key="IndexerPath.ИмяСвоегоКомпьютера" value="D:\projects\it.icmp\lucene_index"/>
+</pre>
+
+h2. Запуск индексатора
+
+* Перед работой необходимо чтобы существовали индексы поиска
+* Скомпилировать проект *indexer*
+* Запустить полученный indexer.exe с командной строки *indexer.exe <путь к файлу web.config> <папка где создать индексы>*
+* После этого индексатор можно не трогать.
+
+h2. Запуск web-проекта
+
+* Для Visuial Studio все понятно, но можно еще "интегрировать IIS 6 и Visuial Studio":http://haacked.com/archive/2008/11/26/asp.net-mvc-on-iis-6-walkthrough.aspx
+* Про запуск ASP.NET MVC проекта на IIS 6 читать "тут":http://usanov.net/63-iis-6-i-aspnet-mvc#comment-137
